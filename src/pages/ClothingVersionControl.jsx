@@ -296,7 +296,6 @@ export default function ClothingVersionControl() {
   const [items, setItems] = useState(() => SEED_ITEMS.map(initVersionedItem))
   const [selectedId, setSelectedId] = useState(SEED_ITEMS[0].id)
   const [activeTab, setActiveTab] = useState("view") // view | edit | history | diff
-  const [draftForm, setDraftForm] = useState(null)
 
   // Diff state — pick two versions to compare
   const [diffA, setDiffA] = useState(0)
@@ -510,7 +509,7 @@ export default function ClothingVersionControl() {
                 </div>
                 <EditForm
                   data={latestSnapshot}
-                  onChange={setDraftForm}
+                  onChange={() => {}}
                   onSave={handleSave}
                   onCancel={() => setActiveTab("view")}
                 />

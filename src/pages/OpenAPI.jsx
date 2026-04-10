@@ -68,7 +68,7 @@ const ENDPOINTS = [
       { key: "occasion", placeholder: "e.g. Wedding" },
       { key: "fabric", placeholder: "e.g. Silk" },
     ],
-    getEndpoint: (p) => "GET /outfits",
+    getEndpoint: () => "GET /outfits",
     getParams: (p) => ({ occasion: p.occasion || "", fabric: p.fabric || "" }),
   },
   {
